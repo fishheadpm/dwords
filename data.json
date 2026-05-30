@@ -1,0 +1,1273 @@
+{
+  "appTitle": "難読語 一問一答",
+  "series": [
+    {
+      "id": "series2",
+      "title": "第2回",
+      "subtitle": "難読語",
+      "questionType": "kanji_to_reading_meaning",
+      "items": [
+        {
+          "kanji": "焦燥",
+          "reading": "しょうそう",
+          "meaning": "焦りいらだつこと"
+        },
+        {
+          "kanji": "常套",
+          "reading": "じょうとう",
+          "meaning": "ありふれた仕方"
+        },
+        {
+          "kanji": "慣習",
+          "reading": "しゅうふく",
+          "meaning": "ひれ伏すこと"
+        },
+        {
+          "kanji": "従容",
+          "reading": "しょうよう",
+          "meaning": "ゆったりとしたさま"
+        },
+        {
+          "kanji": "囑託",
+          "reading": "しょくたく",
+          "meaning": "頼んで任せること"
+        },
+        {
+          "kanji": "所作",
+          "reading": "しょさ",
+          "meaning": "振る舞い"
+        },
+        {
+          "kanji": "所詮",
+          "reading": "しょせん",
+          "meaning": "つまるところ・結局"
+        },
+        {
+          "kanji": "熾烈",
+          "reading": "しれつ",
+          "meaning": "盛んで激しいさま"
+        },
+        {
+          "kanji": "塵芥",
+          "reading": "じんかい",
+          "meaning": "ちりあくた"
+        },
+        {
+          "kanji": "真贋",
+          "reading": "しんがん",
+          "meaning": "本物と偽物"
+        },
+        {
+          "kanji": "箴言",
+          "reading": "しんげん",
+          "meaning": "戒めとなる言葉"
+        },
+        {
+          "kanji": "真摯",
+          "reading": "しんし",
+          "meaning": "真面目なさま"
+        },
+        {
+          "kanji": "斟酌",
+          "reading": "しんしゃく",
+          "meaning": "事情をくみとること"
+        },
+        {
+          "kanji": "辛辣",
+          "reading": "しんらつ",
+          "meaning": "極めて手厳しいこと"
+        },
+        {
+          "kanji": "推敲",
+          "reading": "すいこう",
+          "meaning": "文章を練り直すこと"
+        },
+        {
+          "kanji": "遂行",
+          "reading": "すいこう",
+          "meaning": "成し遂げること"
+        },
+        {
+          "kanji": "出納",
+          "reading": "すいとう",
+          "meaning": "出し入れ"
+        },
+        {
+          "kanji": "趨勢",
+          "reading": "すうせい",
+          "meaning": "物事の成り行き"
+        },
+        {
+          "kanji": "精悍",
+          "reading": "せいかん",
+          "meaning": "たくましく勇敢なさま"
+        },
+        {
+          "kanji": "逝去",
+          "reading": "せいきょ",
+          "meaning": "死ぬの敬語"
+        },
+        {
+          "kanji": "凄惨",
+          "reading": "せいさん",
+          "meaning": "むごたらしいさま"
+        },
+        {
+          "kanji": "脆弱",
+          "reading": "ぜいじゃく",
+          "meaning": "もろく弱いこと"
+        },
+        {
+          "kanji": "寂寥",
+          "reading": "せきりょう",
+          "meaning": "もの寂しいさま"
+        },
+        {
+          "kanji": "折衝",
+          "reading": "せっしょう",
+          "meaning": "かけひき"
+        },
+        {
+          "kanji": "雪辱",
+          "reading": "せつじょく",
+          "meaning": "恥をそそぐこと"
+        },
+        {
+          "kanji": "截断",
+          "reading": "せつだん",
+          "meaning": "断ち切ること"
+        },
+        {
+          "kanji": "折衷",
+          "reading": "せっちゅう",
+          "meaning": "よい点を合わせること"
+        },
+        {
+          "kanji": "刹那",
+          "reading": "せつな",
+          "meaning": "極めて短い時間"
+        },
+        {
+          "kanji": "台詞",
+          "reading": "せりふ",
+          "meaning": "劇中で言う言葉"
+        },
+        {
+          "kanji": "尖鋭",
+          "reading": "せんえい",
+          "meaning": "鋭いさま・急進的"
+        },
+        {
+          "kanji": "僭越",
+          "reading": "せんえつ",
+          "meaning": "出すぎたこと"
+        },
+        {
+          "kanji": "穿鑿",
+          "reading": "せんさく",
+          "meaning": "尋ね求めること"
+        },
+        {
+          "kanji": "漸次",
+          "reading": "ぜんじ",
+          "meaning": "次第に・だんだん"
+        },
+        {
+          "kanji": "羨望",
+          "reading": "せんぼう",
+          "meaning": "うらやむこと"
+        },
+        {
+          "kanji": "闡明",
+          "reading": "せんめい",
+          "meaning": "明らかにすること"
+        },
+        {
+          "kanji": "戦慄",
+          "reading": "せんりつ",
+          "meaning": "おののき震えること"
+        },
+        {
+          "kanji": "象牙",
+          "reading": "ぞうげ",
+          "meaning": "象のきば"
+        },
+        {
+          "kanji": "造詣",
+          "reading": "ぞうけい",
+          "meaning": "理解が深いこと"
+        },
+        {
+          "kanji": "相好",
+          "reading": "そうごう",
+          "meaning": "顔つき・表情"
+        },
+        {
+          "kanji": "相克",
+          "reading": "そうこく",
+          "meaning": "相手と争うこと"
+        },
+        {
+          "kanji": "相殺",
+          "reading": "そうさい",
+          "meaning": "帳消しにすること"
+        },
+        {
+          "kanji": "騒擾",
+          "reading": "そうじょう",
+          "meaning": "騒ぎ立てること"
+        },
+        {
+          "kanji": "双璧",
+          "reading": "そうへき",
+          "meaning": "二つの優れたもの"
+        },
+        {
+          "kanji": "蒼氓",
+          "reading": "そうぼう",
+          "meaning": "人民"
+        },
+        {
+          "kanji": "挿話",
+          "reading": "そうわ",
+          "meaning": "本筋と離れた短い話"
+        },
+        {
+          "kanji": "俗諺",
+          "reading": "ぞくげん",
+          "meaning": "一般に使われることわざ"
+        },
+        {
+          "kanji": "措辞",
+          "reading": "そじ",
+          "meaning": "文章での言葉の使い方"
+        },
+        {
+          "kanji": "咀嚼",
+          "reading": "そしゃく",
+          "meaning": "かみ砕き味わうこと"
+        },
+        {
+          "kanji": "俎上",
+          "reading": "そじょう",
+          "meaning": "まな板の上"
+        },
+        {
+          "kanji": "塑像",
+          "reading": "そぞう",
+          "meaning": "粘土などで作った像"
+        },
+        {
+          "kanji": "措置",
+          "reading": "そち",
+          "meaning": "取り計らうこと"
+        },
+        {
+          "kanji": "忖度",
+          "reading": "そんたく",
+          "meaning": "心中を推し測ること"
+        },
+        {
+          "kanji": "対峙",
+          "reading": "たいじ",
+          "meaning": "向き合って立つこと"
+        },
+        {
+          "kanji": "堆積",
+          "reading": "たいせき",
+          "meaning": "高く積み重なること"
+        },
+        {
+          "kanji": "駘蕩",
+          "reading": "たいとう",
+          "meaning": "のどかなさま"
+        },
+        {
+          "kanji": "頽廃",
+          "reading": "たいはい",
+          "meaning": "不健全な気風になること"
+        },
+        {
+          "kanji": "唾棄",
+          "reading": "だき",
+          "meaning": "軽蔑に値する人物"
+        },
+        {
+          "kanji": "黄昏",
+          "reading": "たそがれ",
+          "meaning": "夕方・夕暮れ"
+        },
+        {
+          "kanji": "手向",
+          "reading": "たむけ",
+          "meaning": "神仏にささげること"
+        },
+        {
+          "kanji": "弾劾",
+          "reading": "だんがい",
+          "meaning": "公人への責任追及"
+        },
+        {
+          "kanji": "耽溺",
+          "reading": "たんでき",
+          "meaning": "ふけりおぼれること"
+        },
+        {
+          "kanji": "団欒",
+          "reading": "だんらん",
+          "meaning": "集まって楽しむこと"
+        },
+        {
+          "kanji": "知音",
+          "reading": "ちいん",
+          "meaning": "親友・知人"
+        },
+        {
+          "kanji": "知己",
+          "reading": "ちき",
+          "meaning": "自分の理解者"
+        },
+        {
+          "kanji": "逐次",
+          "reading": "ちくじ",
+          "meaning": "順次・次々に"
+        },
+        {
+          "kanji": "知悉",
+          "reading": "ちしつ",
+          "meaning": "詳しく知ること"
+        },
+        {
+          "kanji": "緻密",
+          "reading": "ちみつ",
+          "meaning": "きめの細かいさま"
+        },
+        {
+          "kanji": "抽出",
+          "reading": "ちゅうしゅつ",
+          "meaning": "抜き出すこと"
+        },
+        {
+          "kanji": "紐帯",
+          "reading": "ちゅうたい",
+          "meaning": "物事を結びつけるもの"
+        },
+        {
+          "kanji": "躊躇",
+          "reading": "ちゅうちょ",
+          "meaning": "ためらうこと"
+        },
+        {
+          "kanji": "厨房",
+          "reading": "ちゅうぼう",
+          "meaning": "台所・調理室"
+        },
+        {
+          "kanji": "稠密",
+          "reading": "ちゅうみつ",
+          "meaning": "こみ合う様子"
+        },
+        {
+          "kanji": "鳥瞰",
+          "reading": "ちょうかん",
+          "meaning": "全体を眺め渡すこと"
+        },
+        {
+          "kanji": "寵児",
+          "reading": "ちょうじ",
+          "meaning": "もてはやされている人"
+        },
+        {
+          "kanji": "打擲",
+          "reading": "ちょうちゃく",
+          "meaning": "打ちたたくこと"
+        },
+        {
+          "kanji": "凋落",
+          "reading": "ちょうらく",
+          "meaning": "落ちぶれること"
+        },
+        {
+          "kanji": "猪突",
+          "reading": "ちょとつ",
+          "meaning": "突進していくこと"
+        },
+        {
+          "kanji": "椿事",
+          "reading": "ちんじ",
+          "meaning": "珍しいできごと"
+        },
+        {
+          "kanji": "珍重",
+          "reading": "ちんちょう",
+          "meaning": "大切にすること"
+        },
+        {
+          "kanji": "陳腐",
+          "reading": "ちんぷ",
+          "meaning": "ありふれたさま"
+        },
+        {
+          "kanji": "追従",
+          "reading": "ついしょう",
+          "meaning": "機嫌を取ること"
+        },
+        {
+          "kanji": "追悼",
+          "reading": "ついとう",
+          "meaning": "死者をしのぶこと"
+        },
+        {
+          "kanji": "定款",
+          "reading": "ていかん",
+          "meaning": "会社などの基本規則"
+        },
+        {
+          "kanji": "諦観",
+          "reading": "ていかん",
+          "meaning": "悟りあきらめた態度"
+        },
+        {
+          "kanji": "弟泣",
+          "reading": "ていきゅう",
+          "meaning": "涙を流して泣くこと"
+        },
+        {
+          "kanji": "庭訓",
+          "reading": "ていきん",
+          "meaning": "家庭での教育"
+        },
+        {
+          "kanji": "恬淡",
+          "reading": "てんたん",
+          "meaning": "あっさりしたさま"
+        },
+        {
+          "kanji": "伝播",
+          "reading": "でんぱ",
+          "meaning": "伝わり広がること"
+        },
+        {
+          "kanji": "顛末",
+          "reading": "てんまつ",
+          "meaning": "一部始終・いきさつ"
+        },
+        {
+          "kanji": "慟哭",
+          "reading": "どうこく",
+          "meaning": "大声で激しく泣くこと"
+        },
+        {
+          "kanji": "洞察",
+          "reading": "どうさつ",
+          "meaning": "見通すこと"
+        },
+        {
+          "kanji": "踏襲",
+          "reading": "とうしゅう",
+          "meaning": "方針を受け継ぐこと"
+        },
+        {
+          "kanji": "蕩尽",
+          "reading": "とうじん",
+          "meaning": "財産を使い果たすこと"
+        },
+        {
+          "kanji": "撞着",
+          "reading": "どうちゃく",
+          "meaning": "矛盾していること"
+        },
+        {
+          "kanji": "疼痛",
+          "reading": "とうつう",
+          "meaning": "ずきずきとうずく痛み"
+        },
+        {
+          "kanji": "獰猛",
+          "reading": "どうもう",
+          "meaning": "荒々しいこと"
+        },
+        {
+          "kanji": "陶冶",
+          "reading": "とうや",
+          "meaning": "鍛えて育てること"
+        },
+        {
+          "kanji": "逗留",
+          "reading": "とうりゅう",
+          "meaning": "旅先で滞在すること"
+        },
+        {
+          "kanji": "匿名",
+          "reading": "とくめい",
+          "meaning": "実名を隠すこと"
+        },
+        {
+          "kanji": "咄嗟",
+          "reading": "とっさ",
+          "meaning": "ごくわずかな時間"
+        },
+        {
+          "kanji": "怒濤",
+          "reading": "どとう",
+          "meaning": "激しく荒れる大波"
+        },
+        {
+          "kanji": "吐露",
+          "reading": "とろ",
+          "meaning": "隠さず述べること"
+        },
+        {
+          "kanji": "就中",
+          "reading": "なかんずく",
+          "meaning": "ことに・特に"
+        },
+        {
+          "kanji": "馴染",
+          "reading": "なじみ",
+          "meaning": "馴れ親しんだ仲"
+        },
+        {
+          "kanji": "捺印",
+          "reading": "なついん",
+          "meaning": "判を押すこと"
+        },
+        {
+          "kanji": "如実",
+          "reading": "にょじつ",
+          "meaning": "実際のまま"
+        },
+        {
+          "kanji": "捏造",
+          "reading": "ねつぞう",
+          "meaning": "でっちあげること"
+        },
+        {
+          "kanji": "長閑",
+          "reading": "のどか",
+          "meaning": "のんびりしたさま"
+        },
+        {
+          "kanji": "暖簾",
+          "reading": "のれん",
+          "meaning": "店先に張る布"
+        },
+        {
+          "kanji": "呑気",
+          "reading": "のんき",
+          "meaning": "のんびりしていること"
+        },
+        {
+          "kanji": "徘徊",
+          "reading": "はいかい",
+          "meaning": "うろうろすること"
+        },
+        {
+          "kanji": "稗史",
+          "reading": "はいし",
+          "meaning": "小説体の歴史"
+        },
+        {
+          "kanji": "背馳",
+          "reading": "はいち",
+          "meaning": "そむき離れること"
+        },
+        {
+          "kanji": "剥奪",
+          "reading": "はくだつ",
+          "meaning": "取り上げること"
+        },
+        {
+          "kanji": "暴露",
+          "reading": "ばくろ",
+          "meaning": "悪事を知らせること"
+        },
+        {
+          "kanji": "破綻",
+          "reading": "はたん",
+          "meaning": "破れ壊れること"
+        },
+        {
+          "kanji": "跋扈",
+          "reading": "ばっこ",
+          "meaning": "のさばりはびこること"
+        },
+        {
+          "kanji": "法度",
+          "reading": "はっと",
+          "meaning": "法令・禁制"
+        },
+        {
+          "kanji": "溌剌",
+          "reading": "はつらつ",
+          "meaning": "生気があり元気なさま"
+        },
+        {
+          "kanji": "罵倒",
+          "reading": "ばとう",
+          "meaning": "激しくののしること"
+        },
+        {
+          "kanji": "範疇",
+          "reading": "はんちゅう",
+          "meaning": "基本的な区分"
+        },
+        {
+          "kanji": "反駁",
+          "reading": "はんばく",
+          "meaning": "反対し論じ返すこと"
+        },
+        {
+          "kanji": "頒布",
+          "reading": "はんぷ",
+          "meaning": "広く分け配ること"
+        },
+        {
+          "kanji": "煩悶",
+          "reading": "はんもん",
+          "meaning": "悩み苦しむこと"
+        },
+        {
+          "kanji": "氾濫",
+          "reading": "はんらん",
+          "meaning": "あふれ出ること"
+        },
+        {
+          "kanji": "伴侶",
+          "reading": "はんりょ",
+          "meaning": "仲間・連れ"
+        },
+        {
+          "kanji": "凡例",
+          "reading": "はんれい",
+          "meaning": "本の初めの例言"
+        },
+        {
+          "kanji": "庇護",
+          "reading": "ひご",
+          "meaning": "かばって守ること"
+        },
+        {
+          "kanji": "批准",
+          "reading": "ひじゅん",
+          "meaning": "条約の最終的な確認"
+        },
+        {
+          "kanji": "畢竟",
+          "reading": "ひっきょう",
+          "meaning": "つまるところ"
+        },
+        {
+          "kanji": "逼迫",
+          "reading": "ひっぱく",
+          "meaning": "差し迫ること"
+        },
+        {
+          "kanji": "罷免",
+          "reading": "ひめん",
+          "meaning": "職をやめさせること"
+        },
+        {
+          "kanji": "剽軽",
+          "reading": "ひょうきん",
+          "meaning": "滑稽なさま"
+        },
+        {
+          "kanji": "標榜",
+          "reading": "ひょうぼう",
+          "meaning": "公然と示すこと"
+        },
+        {
+          "kanji": "肥沃",
+          "reading": "ひよく",
+          "meaning": "土地が肥えていること"
+        },
+        {
+          "kanji": "顰蹙",
+          "reading": "ひんしゅく",
+          "meaning": "顔をしかめること"
+        },
+        {
+          "kanji": "敏捷",
+          "reading": "びんしょう",
+          "meaning": "すばしこいこと"
+        },
+        {
+          "kanji": "頻繁",
+          "reading": "ひんぱん",
+          "meaning": "繰り返し起こるさま"
+        },
+        {
+          "kanji": "紊乱",
+          "reading": "びんらん",
+          "meaning": "秩序が乱れること"
+        },
+        {
+          "kanji": "吹聴",
+          "reading": "ふいちょう",
+          "meaning": "言い触らすこと"
+        },
+        {
+          "kanji": "訃音",
+          "reading": "ふいん",
+          "meaning": "死亡の知らせ"
+        },
+        {
+          "kanji": "敷衍",
+          "reading": "ふえん",
+          "meaning": "延べ広げること"
+        },
+        {
+          "kanji": "府県",
+          "reading": "ふかん",
+          "meaning": "高所で見下ろすこと"
+        },
+        {
+          "kanji": "福音",
+          "reading": "ふくいん",
+          "meaning": "喜ばしい知らせ"
+        },
+        {
+          "kanji": "普請",
+          "reading": "ふしん",
+          "meaning": "家を建てること"
+        },
+        {
+          "kanji": "払拭",
+          "reading": "ふっしょく",
+          "meaning": "取り除いて消すこと"
+        },
+        {
+          "kanji": "不憫",
+          "reading": "ふびん",
+          "meaning": "かわいそうなこと"
+        },
+        {
+          "kanji": "侮蔑",
+          "reading": "ぶべつ",
+          "meaning": "人をばかにすること"
+        },
+        {
+          "kanji": "無聊",
+          "reading": "ぶりょう",
+          "meaning": "退屈"
+        },
+        {
+          "kanji": "紛擾",
+          "reading": "ふんじょう",
+          "meaning": "争いでもめること"
+        },
+        {
+          "kanji": "憤怒",
+          "reading": "ふんぬ",
+          "meaning": "激しくいきどおること"
+        },
+        {
+          "kanji": "閉塞",
+          "reading": "へいそく",
+          "meaning": "閉じふさぐこと"
+        },
+        {
+          "kanji": "辟易",
+          "reading": "へきえき",
+          "meaning": "うんざりすること"
+        },
+        {
+          "kanji": "便宜",
+          "reading": "べんぎ",
+          "meaning": "都合のよいこと"
+        },
+        {
+          "kanji": "鞭撻",
+          "reading": "べんたつ",
+          "meaning": "強く励ますこと"
+        },
+        {
+          "kanji": "萌芽",
+          "reading": "ほうが",
+          "meaning": "芽が出ること"
+        },
+        {
+          "kanji": "彷徨",
+          "reading": "ほうこう",
+          "meaning": "さまようこと"
+        },
+        {
+          "kanji": "放恣",
+          "reading": "ほうし",
+          "meaning": "勝手気ままなこと"
+        },
+        {
+          "kanji": "芳醇",
+          "reading": "ほうじゅん",
+          "meaning": "香りの高いこと"
+        },
+        {
+          "kanji": "幇助",
+          "reading": "ほうじょ",
+          "meaning": "手助けすること"
+        },
+        {
+          "kanji": "豊饒",
+          "reading": "ほうじょう",
+          "meaning": "豊かなこと"
+        },
+        {
+          "kanji": "呆然",
+          "reading": "ぼうぜん",
+          "meaning": "気の抜けたさま"
+        },
+        {
+          "kanji": "放擲",
+          "reading": "ほうてき",
+          "meaning": "放っておくこと"
+        },
+        {
+          "kanji": "冒瀆",
+          "reading": "ぼうとく",
+          "meaning": "神聖さをけがすこと"
+        },
+        {
+          "kanji": "髣髴",
+          "reading": "ほうふつ",
+          "meaning": "よく似ているさま"
+        },
+        {
+          "kanji": "放埒",
+          "reading": "ほうらつ",
+          "meaning": "遊楽にふけること"
+        },
+        {
+          "kanji": "木（朴）訥",
+          "reading": "ぼくとつ",
+          "meaning": "無口で実直なこと"
+        },
+        {
+          "kanji": "反故",
+          "reading": "ほご",
+          "meaning": "役立たずのもの"
+        },
+        {
+          "kanji": "補塡",
+          "reading": "ほてん",
+          "meaning": "不足を補うこと"
+        },
+        {
+          "kanji": "梵鐘",
+          "reading": "ぼんしょう",
+          "meaning": "寺院の釣り鐘"
+        },
+        {
+          "kanji": "煩悩",
+          "reading": "ぼんのう",
+          "meaning": "心身を乱す欲望"
+        },
+        {
+          "kanji": "翻弄",
+          "reading": "ほんろう",
+          "meaning": "自在にもてあそぶこと"
+        },
+        {
+          "kanji": "邁進",
+          "reading": "まいしん",
+          "meaning": "突き進むこと"
+        },
+        {
+          "kanji": "埋没",
+          "reading": "まいぼつ",
+          "meaning": "うずもれ隠れること"
+        },
+        {
+          "kanji": "末裔",
+          "reading": "まつえい",
+          "meaning": "子孫"
+        },
+        {
+          "kanji": "蔓延",
+          "reading": "まんえん",
+          "meaning": "はびこり広がること"
+        },
+        {
+          "kanji": "冥利",
+          "reading": "みょうり",
+          "meaning": "神仏の利益・恩恵"
+        },
+        {
+          "kanji": "無垢",
+          "reading": "むく",
+          "meaning": "けがれのないこと"
+        },
+        {
+          "kanji": "無碍",
+          "reading": "むげ",
+          "meaning": "邪魔がないこと"
+        },
+        {
+          "kanji": "名刹",
+          "reading": "めいさつ",
+          "meaning": "由緒ある有名な寺"
+        },
+        {
+          "kanji": "瞑想",
+          "reading": "めいそう",
+          "meaning": "目を閉じ考えること"
+        },
+        {
+          "kanji": "冥福",
+          "reading": "めいふく",
+          "meaning": "死後の幸福"
+        },
+        {
+          "kanji": "眩暈",
+          "reading": "めまい",
+          "meaning": "目がくらむこと"
+        },
+        {
+          "kanji": "妄執",
+          "reading": "もうしゅう",
+          "meaning": "迷いの心による執念"
+        },
+        {
+          "kanji": "朦朧",
+          "reading": "もうろう",
+          "meaning": "かすんださま"
+        },
+        {
+          "kanji": "悶着",
+          "reading": "もんちゃく",
+          "meaning": "もめごと・いさかい"
+        },
+        {
+          "kanji": "揶揄",
+          "reading": "やゆ",
+          "meaning": "からかうこと"
+        },
+        {
+          "kanji": "弥生",
+          "reading": "やよい",
+          "meaning": "陰暦三月"
+        },
+        {
+          "kanji": "遊説",
+          "reading": "ゆうぜい",
+          "meaning": "意見を説き回ること"
+        },
+        {
+          "kanji": "所以",
+          "reading": "ゆえん",
+          "meaning": "わけ・いわれ・根拠"
+        },
+        {
+          "kanji": "容喙",
+          "reading": "ようかい",
+          "meaning": "口出しをすること"
+        },
+        {
+          "kanji": "擁護",
+          "reading": "ようご",
+          "meaning": "かばい守ること"
+        },
+        {
+          "kanji": "夭折",
+          "reading": "ようせつ",
+          "meaning": "年が若くして死ぬこと"
+        },
+        {
+          "kanji": "揺籃",
+          "reading": "ようらん",
+          "meaning": "ゆりかご・初期段階"
+        },
+        {
+          "kanji": "礼讃",
+          "reading": "らいさん",
+          "meaning": "ほめたたえること"
+        },
+        {
+          "kanji": "磊落",
+          "reading": "らいらく",
+          "meaning": "こだわりがないこと"
+        },
+        {
+          "kanji": "烙印",
+          "reading": "らくいん",
+          "meaning": "刑罰の焼き印"
+        },
+        {
+          "kanji": "拉致",
+          "reading": "らち",
+          "meaning": "無理に連行すること"
+        },
+        {
+          "kanji": "埒外",
+          "reading": "らちがい",
+          "meaning": "枠の外"
+        },
+        {
+          "kanji": "辣腕",
+          "reading": "らつわん",
+          "meaning": "てきぱきやれる能力"
+        },
+        {
+          "kanji": "爛熟",
+          "reading": "らんじゅく",
+          "meaning": "熟れすぎること"
+        },
+        {
+          "kanji": "爛漫",
+          "reading": "らんまん",
+          "meaning": "花が咲き誇るさま"
+        },
+        {
+          "kanji": "俚言",
+          "reading": "りげん",
+          "meaning": "俗語・方言"
+        },
+        {
+          "kanji": "罹災",
+          "reading": "りさい",
+          "meaning": "災害を受けること"
+        },
+        {
+          "kanji": "律儀",
+          "reading": "りちぎ",
+          "meaning": "義理堅いこと"
+        },
+        {
+          "kanji": "流暢",
+          "reading": "りゅうちょう",
+          "meaning": "言葉が滑らかなさま"
+        },
+        {
+          "kanji": "凌駕",
+          "reading": "りょうが",
+          "meaning": "他を圧すること"
+        },
+        {
+          "kanji": "吝嗇",
+          "reading": "りんしょく",
+          "meaning": "けち"
+        },
+        {
+          "kanji": "坩堝",
+          "reading": "るつぼ",
+          "meaning": "入り乱れているたとえ"
+        },
+        {
+          "kanji": "流布",
+          "reading": "るふ",
+          "meaning": "世間に知れ渡ること"
+        },
+        {
+          "kanji": "零落",
+          "reading": "れいらく",
+          "meaning": "おちぶれること"
+        },
+        {
+          "kanji": "憐憫",
+          "reading": "れんびん",
+          "meaning": "あわれむこと"
+        },
+        {
+          "kanji": "漏洩",
+          "reading": "ろうえい",
+          "meaning": "もれること"
+        },
+        {
+          "kanji": "狼狽",
+          "reading": "ろうばい",
+          "meaning": "うろたえ騒ぐこと"
+        },
+        {
+          "kanji": "緑青",
+          "reading": "ろくしょう",
+          "meaning": "銅につく緑色のさび"
+        },
+        {
+          "kanji": "呂律",
+          "reading": "ろれつ",
+          "meaning": "ものを言うときの調子"
+        },
+        {
+          "kanji": "歪曲",
+          "reading": "わいきょく",
+          "meaning": "ゆがめ曲げること"
+        },
+        {
+          "kanji": "矮小",
+          "reading": "わいしょう",
+          "meaning": "背が低く小さいさま"
+        },
+        {
+          "kanji": "賄賂",
+          "reading": "わいろ",
+          "meaning": "職務上不正な贈り物"
+        },
+        {
+          "kanji": "湾曲",
+          "reading": "わんきょく",
+          "meaning": "弓なりに曲がること"
+        },
+        {
+          "kanji": "海女",
+          "reading": "あま",
+          "meaning": "海にもぐって漁をする女性"
+        },
+        {
+          "kanji": "海士",
+          "reading": "あま",
+          "meaning": "海にもぐって漁をする男性"
+        },
+        {
+          "kanji": "息吹",
+          "reading": "いぶき",
+          "meaning": "息づかい"
+        },
+        {
+          "kanji": "浮気",
+          "reading": "うわき",
+          "meaning": "心変わり"
+        },
+        {
+          "kanji": "お神酒",
+          "reading": "おみき",
+          "meaning": "神前に供える酒"
+        },
+        {
+          "kanji": "母屋",
+          "reading": "おもや",
+          "meaning": "家の中心となる建物"
+        },
+        {
+          "kanji": "母家",
+          "reading": "おもや",
+          "meaning": "家の中心となる建物"
+        },
+        {
+          "kanji": "神楽",
+          "reading": "かぐら",
+          "meaning": "神に奉納する歌舞や舞"
+        },
+        {
+          "kanji": "河岸",
+          "reading": "かし",
+          "meaning": "川岸・市場"
+        },
+        {
+          "kanji": "蚊帳",
+          "reading": "かや",
+          "meaning": "蚊よけの網"
+        },
+        {
+          "kanji": "玄人",
+          "reading": "くろうと",
+          "meaning": "その道の専門家"
+        },
+        {
+          "kanji": "居士",
+          "reading": "こじ",
+          "meaning": "在家の男性"
+        },
+        {
+          "kanji": "雑魚",
+          "reading": "ざこ",
+          "meaning": "小魚"
+        },
+        {
+          "kanji": "桟敷",
+          "reading": "さじき",
+          "meaning": "見物席"
+        },
+        {
+          "kanji": "数珠",
+          "reading": "じゅず",
+          "meaning": "念仏の際に用いる珠"
+        },
+        {
+          "kanji": "素人",
+          "reading": "しろうと",
+          "meaning": "専門家でない人"
+        },
+        {
+          "kanji": "師走",
+          "reading": "しわす",
+          "meaning": "十二月"
+        },
+        {
+          "kanji": "数寄屋",
+          "reading": "すきや",
+          "meaning": "茶室風の建築様式・茶室"
+        },
+        {
+          "kanji": "山車",
+          "reading": "だし",
+          "meaning": "祭礼で引き回す飾り車"
+        },
+        {
+          "kanji": "稚児",
+          "reading": "ちご",
+          "meaning": "寺社に仕える子ども・祭礼で装う子ども"
+        },
+        {
+          "kanji": "築山",
+          "reading": "つきやま",
+          "meaning": "庭園に人工的に築いた小さな山"
+        },
+        {
+          "kanji": "伝馬船",
+          "reading": "てんません",
+          "meaning": "人や荷物を運ぶための小型の和船"
+        },
+        {
+          "kanji": "投網",
+          "reading": "とあみ",
+          "meaning": "円形に投げ広げて魚を捕る網"
+        },
+        {
+          "kanji": "十重二十重",
+          "reading": "とえはたえ",
+          "meaning": "幾重にも重なっているさま"
+        },
+        {
+          "kanji": "読経",
+          "reading": "どきょう",
+          "meaning": "経文を読むこと"
+        },
+        {
+          "kanji": "仲人",
+          "reading": "なこうど",
+          "meaning": "結婚の仲介人"
+        },
+        {
+          "kanji": "野良",
+          "reading": "のら",
+          "meaning": "野生・放し飼い"
+        },
+        {
+          "kanji": "祝詞",
+          "reading": "のりと",
+          "meaning": "神前で唱える言葉"
+        },
+        {
+          "kanji": "猛者",
+          "reading": "もさ",
+          "meaning": "勇ましい人"
+        },
+        {
+          "kanji": "八百長",
+          "reading": "やおちょう",
+          "meaning": "出来レース"
+        },
+        {
+          "kanji": "浴衣",
+          "reading": "ゆかた",
+          "meaning": "夏の着物"
+        },
+        {
+          "kanji": "寄席",
+          "reading": "よせ",
+          "meaning": "落語などの演芸場"
+        }
+      ]
+    }
+  ]
+}
